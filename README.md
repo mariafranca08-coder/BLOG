@@ -1,8 +1,3 @@
-# BLOG
-EMPATIA
-# Entre Nós — Blog sobre Empatia
-
-```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -27,7 +22,7 @@ body{
 /* CABEÇALHO */
 
 header{
-    background:white;
+    background:#ffffff;
     padding:18px 8%;
     display:flex;
     justify-content:space-between;
@@ -155,6 +150,7 @@ nav a:hover{
     width:100%;
     height:360px;
     object-fit:cover;
+    display:block;
 }
 
 .post-conteudo{
@@ -214,6 +210,10 @@ nav a:hover{
 
 .acoes button:hover{
     background:#cce9f3;
+}
+
+.acoes button.clicado{
+    background:#b8e1ef;
 }
 
 /* COMENTÁRIOS */
@@ -313,6 +313,10 @@ footer{
         font-size:45px;
     }
 
+    .hero p{
+        font-size:18px;
+    }
+
     .post img{
         height:250px;
     }
@@ -330,8 +334,6 @@ footer{
 
 <body>
 
-<!-- CABEÇALHO -->
-
 <header>
 
     <div class="logo">💙 Entre Nós</div>
@@ -344,8 +346,6 @@ footer{
 
 </header>
 
-
-<!-- CAPA -->
 
 <section class="hero" id="inicio">
 
@@ -364,25 +364,23 @@ footer{
 </section>
 
 
-<!-- PESQUISA -->
-
 <section class="pesquisa">
 
     <input
         type="text"
         id="buscar"
         placeholder="🔎 Pesquisar no blog..."
-        onkeyup="pesquisar()"
+        oninput="pesquisar()"
     >
 
 </section>
 
 
-<!-- CATEGORIAS -->
-
 <div class="categorias">
 
-    <button onclick="filtrar('todos')">Todos</button>
+    <button onclick="filtrar('todos')">
+        Todos
+    </button>
 
     <button onclick="filtrar('escola')">
         🏫 Empatia na Escola
@@ -414,7 +412,7 @@ footer{
 
 <article class="post" data-categoria="ouvir">
 
-<img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1400&q=80">
+<img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1400&q=80" alt="Pessoas conversando">
 
 <div class="post-conteudo">
 
@@ -453,15 +451,15 @@ footer{
 <div class="acoes">
 
 <button onclick="curtir(this)">
-👍 Curtir <span>0</span>
+    👍 Curtir <span>0</span>
 </button>
 
 <button onclick="descurtir(this)">
-👎 Não curtir <span>0</span>
+    👎 Não curtir <span>0</span>
 </button>
 
 <button onclick="compartilhar()">
-📤 Compartilhar
+    📤 Compartilhar
 </button>
 
 </div>
@@ -470,12 +468,22 @@ footer{
 
 <h3>💬 Comentários</h3>
 
-<input type="text" placeholder="Seu nome" class="nome">
+<input
+    type="text"
+    placeholder="Seu nome"
+    class="nome"
+>
 
-<textarea placeholder="O que você achou desse post?" class="texto"></textarea>
+<textarea
+    placeholder="O que você achou desse post?"
+    class="texto"
+></textarea>
 
-<button class="enviar" onclick="comentar(this)">
-Enviar comentário
+<button
+    class="enviar"
+    onclick="comentar(this)"
+>
+    Enviar comentário
 </button>
 
 <div class="lista"></div>
@@ -483,6 +491,7 @@ Enviar comentário
 </div>
 
 </div>
+
 </article>
 
 
@@ -490,7 +499,7 @@ Enviar comentário
 
 <article class="post" data-categoria="escola">
 
-<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1400&q=80">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1400&q=80" alt="Sala de aula">
 
 <div class="post-conteudo">
 
@@ -529,15 +538,15 @@ Enviar comentário
 <div class="acoes">
 
 <button onclick="curtir(this)">
-👍 Curtir <span>0</span>
+    👍 Curtir <span>0</span>
 </button>
 
 <button onclick="descurtir(this)">
-👎 Não curtir <span>0</span>
+    👎 Não curtir <span>0</span>
 </button>
 
 <button onclick="compartilhar()">
-📤 Compartilhar
+    📤 Compartilhar
 </button>
 
 </div>
@@ -548,10 +557,13 @@ Enviar comentário
 
 <input type="text" placeholder="Seu nome" class="nome">
 
-<textarea placeholder="O que você achou desse post?" class="texto"></textarea>
+<textarea
+    placeholder="O que você achou desse post?"
+    class="texto"
+></textarea>
 
 <button class="enviar" onclick="comentar(this)">
-Enviar comentário
+    Enviar comentário
 </button>
 
 <div class="lista"></div>
@@ -559,6 +571,7 @@ Enviar comentário
 </div>
 
 </div>
+
 </article>
 
 
@@ -566,7 +579,7 @@ Enviar comentário
 
 <article class="post" data-categoria="respeito">
 
-<img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1400&q=80">
+<img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1400&q=80" alt="Amigos juntos">
 
 <div class="post-conteudo">
 
@@ -603,15 +616,15 @@ Enviar comentário
 <div class="acoes">
 
 <button onclick="curtir(this)">
-👍 Curtir <span>0</span>
+    👍 Curtir <span>0</span>
 </button>
 
 <button onclick="descurtir(this)">
-👎 Não curtir <span>0</span>
+    👎 Não curtir <span>0</span>
 </button>
 
 <button onclick="compartilhar()">
-📤 Compartilhar
+    📤 Compartilhar
 </button>
 
 </div>
@@ -622,10 +635,13 @@ Enviar comentário
 
 <input type="text" placeholder="Seu nome" class="nome">
 
-<textarea placeholder="O que você achou desse post?" class="texto"></textarea>
+<textarea
+    placeholder="O que você achou desse post?"
+    class="texto"
+></textarea>
 
 <button class="enviar" onclick="comentar(this)">
-Enviar comentário
+    Enviar comentário
 </button>
 
 <div class="lista"></div>
@@ -633,6 +649,7 @@ Enviar comentário
 </div>
 
 </div>
+
 </article>
 
 
@@ -640,7 +657,7 @@ Enviar comentário
 
 <article class="post" data-categoria="amizade">
 
-<img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=1400&q=80">
+<img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=1400&q=80" alt="Grupo de amigos">
 
 <div class="post-conteudo">
 
@@ -677,15 +694,15 @@ Enviar comentário
 <div class="acoes">
 
 <button onclick="curtir(this)">
-👍 Curtir <span>0</span>
+    👍 Curtir <span>0</span>
 </button>
 
 <button onclick="descurtir(this)">
-👎 Não curtir <span>0</span>
+    👎 Não curtir <span>0</span>
 </button>
 
 <button onclick="compartilhar()">
-📤 Compartilhar
+    📤 Compartilhar
 </button>
 
 </div>
@@ -696,10 +713,13 @@ Enviar comentário
 
 <input type="text" placeholder="Seu nome" class="nome">
 
-<textarea placeholder="O que você achou desse post?" class="texto"></textarea>
+<textarea
+    placeholder="O que você achou desse post?"
+    class="texto"
+></textarea>
 
 <button class="enviar" onclick="comentar(this)">
-Enviar comentário
+    Enviar comentário
 </button>
 
 <div class="lista"></div>
@@ -707,6 +727,7 @@ Enviar comentário
 </div>
 
 </div>
+
 </article>
 
 
@@ -714,7 +735,7 @@ Enviar comentário
 
 <article class="post" data-categoria="respeito">
 
-<img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=1400&q=80">
+<img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=1400&q=80" alt="Pessoas ajudando">
 
 <div class="post-conteudo">
 
@@ -737,30 +758,30 @@ Enviar comentário
 </p>
 
 <p>
-    Segurar a porta para alguém, ajudar uma pessoa que
-    está com dificuldade, agradecer, pedir desculpas
-    ou simplesmente perguntar se está tudo bem são
-    exemplos de comportamentos que demonstram atenção
-    com quem está ao nosso redor.
+    Ajudar uma pessoa que está com dificuldade,
+    agradecer, pedir desculpas ou simplesmente
+    perguntar se está tudo bem são exemplos de
+    comportamentos que demonstram atenção.
 </p>
 
 <p>
     Quando essas atitudes se tornam parte da nossa
-    rotina, ajudamos a criar ambientes mais gentis.
+    rotina, ajudamos a criar ambientes mais gentis
+    e acolhedores.
 </p>
 
 <div class="acoes">
 
 <button onclick="curtir(this)">
-👍 Curtir <span>0</span>
+    👍 Curtir <span>0</span>
 </button>
 
 <button onclick="descurtir(this)">
-👎 Não curtir <span>0</span>
+    👎 Não curtir <span>0</span>
 </button>
 
 <button onclick="compartilhar()">
-📤 Compartilhar
+    📤 Compartilhar
 </button>
 
 </div>
@@ -771,10 +792,13 @@ Enviar comentário
 
 <input type="text" placeholder="Seu nome" class="nome">
 
-<textarea placeholder="O que você achou desse post?" class="texto"></textarea>
+<textarea
+    placeholder="O que você achou desse post?"
+    class="texto"
+></textarea>
 
 <button class="enviar" onclick="comentar(this)">
-Enviar comentário
+    Enviar comentário
 </button>
 
 <div class="lista"></div>
@@ -782,6 +806,7 @@ Enviar comentário
 </div>
 
 </div>
+
 </article>
 
 
@@ -789,7 +814,7 @@ Enviar comentário
 
 <article class="post" data-categoria="ouvir">
 
-<img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1400&q=80">
+<img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1400&q=80" alt="Pessoas conversando">
 
 <div class="post-conteudo">
 
@@ -828,15 +853,15 @@ Enviar comentário
 <div class="acoes">
 
 <button onclick="curtir(this)">
-👍 Curtir <span>0</span>
+    👍 Curtir <span>0</span>
 </button>
 
 <button onclick="descurtir(this)">
-👎 Não curtir <span>0</span>
+    👎 Não curtir <span>0</span>
 </button>
 
 <button onclick="compartilhar()">
-📤 Compartilhar
+    📤 Compartilhar
 </button>
 
 </div>
@@ -847,10 +872,13 @@ Enviar comentário
 
 <input type="text" placeholder="Seu nome" class="nome">
 
-<textarea placeholder="O que você achou desse post?" class="texto"></textarea>
+<textarea
+    placeholder="O que você achou desse post?"
+    class="texto"
+></textarea>
 
 <button class="enviar" onclick="comentar(this)">
-Enviar comentário
+    Enviar comentário
 </button>
 
 <div class="lista"></div>
@@ -858,12 +886,11 @@ Enviar comentário
 </div>
 
 </div>
+
 </article>
 
 </main>
 
-
-<!-- SOBRE -->
 
 <section class="frase" id="sobre">
 
@@ -889,25 +916,29 @@ Enviar comentário
 
 <script>
 
-/* LIKE */
+/* CURTIR */
 
 function curtir(botao){
 
-    let numero=botao.querySelector("span");
+    let numero = botao.querySelector("span");
 
-    numero.textContent=
-    Number(numero.textContent)+1;
+    numero.textContent =
+        Number(numero.textContent) + 1;
+
+    botao.classList.add("clicado");
 }
 
 
-/* DISLIKE */
+/* NÃO CURTIR */
 
 function descurtir(botao){
 
-    let numero=botao.querySelector("span");
+    let numero = botao.querySelector("span");
 
-    numero.textContent=
-    Number(numero.textContent)+1;
+    numero.textContent =
+        Number(numero.textContent) + 1;
+
+    botao.classList.add("clicado");
 }
 
 
@@ -915,21 +946,35 @@ function descurtir(botao){
 
 function compartilhar(){
 
+    const link = window.location.href;
+
     if(navigator.share){
 
         navigator.share({
             title:"Entre Nós - Blog sobre Empatia",
-            text:"Confira este post sobre empatia 💙",
-            url:window.location.href
-        });
+            text:"Confira este blog sobre empatia 💙",
+            url:link
+        }).catch(function(){});
 
     }else{
 
-        navigator.clipboard.writeText(
-            window.location.href
-        );
+        if(navigator.clipboard){
 
-        alert("🔗 Link copiado! Você pode compartilhar agora.");
+            navigator.clipboard.writeText(link).then(function(){
+
+                alert("🔗 Link copiado! Agora você pode compartilhar.");
+
+            }).catch(function(){
+
+                alert("Copie o endereço desta página para compartilhar.");
+
+            });
+
+        }else{
+
+            alert("Copie o endereço desta página para compartilhar.");
+
+        }
 
     }
 }
@@ -939,38 +984,53 @@ function compartilhar(){
 
 function comentar(botao){
 
-    let area=
-    botao.parentElement;
+    const area =
+        botao.closest(".area-comentario");
 
-    let nome=
-    area.querySelector(".nome").value.trim();
+    const nome =
+        area.querySelector(".nome").value.trim();
 
-    let texto=
-    area.querySelector(".texto").value.trim();
+    const texto =
+        area.querySelector(".texto").value.trim();
 
-    let lista=
-    area.querySelector(".lista");
+    const lista =
+        area.querySelector(".lista");
 
-    if(nome==="" || texto===""){
+    if(nome === "" || texto === ""){
 
         alert("Preencha seu nome e seu comentário!");
 
         return;
     }
 
-    let novo=
-    document.createElement("div");
+    const comentario =
+        document.createElement("div");
 
-    novo.className="comentario";
+    comentario.className = "comentario";
 
-    novo.innerHTML=
-    "<strong>"+nome+"</strong><br>"+texto;
+    const nomeElemento =
+        document.createElement("strong");
 
-    lista.prepend(novo);
+    nomeElemento.textContent = nome;
 
-    area.querySelector(".nome").value="";
+    const textoElemento =
+        document.createElement("div");
 
-    area.querySelector(".texto").value="";
+    textoElemento.textContent = texto;
+
+    comentario.appendChild(nomeElemento);
+
+    comentario.appendChild(
+        document.createElement("br")
+    );
+
+    comentario.appendChild(textoElemento);
+
+    lista.prepend(comentario);
+
+    area.querySelector(".nome").value = "";
+
+    area.querySelector(".texto").value = "";
 }
 
 
@@ -978,53 +1038,57 @@ function comentar(botao){
 
 function pesquisar(){
 
-    let busca=
-    document
-    .getElementById("buscar")
-    .value
-    .toLowerCase();
+    const busca =
+        document
+        .getElementById("buscar")
+        .value
+        .toLowerCase()
+        .trim();
 
-    let posts=
-    document.querySelectorAll(".post");
+    const posts =
+        document.querySelectorAll(".post");
 
-    posts.forEach(post=>{
+    posts.forEach(function(post){
 
-        let texto=
-        post.innerText.toLowerCase();
+        const texto =
+            post.innerText.toLowerCase();
 
         if(texto.includes(busca)){
 
-            post.style.display="block";
+            post.style.display = "block";
 
         }else{
 
-            post.style.display="none";
+            post.style.display = "none";
 
         }
 
     });
+
 }
 
 
-/* FILTRO */
+/* CATEGORIAS */
 
 function filtrar(categoria){
 
-    let posts=
-    document.querySelectorAll(".post");
+    const posts =
+        document.querySelectorAll(".post");
 
-    posts.forEach(post=>{
+    document.getElementById("buscar").value = "";
+
+    posts.forEach(function(post){
 
         if(
-            categoria==="todos" ||
-            post.dataset.categoria===categoria
+            categoria === "todos" ||
+            post.dataset.categoria === categoria
         ){
 
-            post.style.display="block";
+            post.style.display = "block";
 
         }else{
 
-            post.style.display="none";
+            post.style.display = "none";
 
         }
 
@@ -1036,5 +1100,3 @@ function filtrar(categoria){
 
 </body>
 </html>
-```
-
